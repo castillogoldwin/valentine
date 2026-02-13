@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegant Valentine Bouquet</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #fff0f5, #ffc2d1, #ffb3c6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Georgia", serif;
+    overflow: hidden;
+}
+
+h1 {
+    position: absolute;
+    top: 30px;
+    font-size: 2.5rem;
+    color: #800020;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Bouquet Container */
+.bouquet {
+    position: relative;
+    width: 320px;
+    height: 420px;
+}
+
+/* Improved Rose */
+.rose {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+}
+
+.petal {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle at 30% 30%, #ff758f, #800020);
+    border-radius: 50%;
+    transform-origin: center;
+}
+
+.petal:nth-child(1) { top: 15px; left: 15px; }
+.petal:nth-child(2) { top: 0; left: 15px; }
+.petal:nth-child(3) { top: 15px; left: 0; }
+.petal:nth-child(4) { top: 15px; left: 30px; }
+.petal:nth-child(5) { top: 30px; left: 15px; }
+
+/* Center bud */
+.center {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, #ff4d6d, #5a0014);
+    border-radius: 50%;
+    top: 30px;
+    left: 30px;
+}
+
+/* Stem */
+.stem {
+    position: absolute;
+    width: 6px;
+    height: 140px;
+    background: #2e8b57;
+    top: 90px;
+    left: 42px;
+    border-radius: 3px;
+}
+
+/* Leaves */
+.leaf {
+    position: absolute;
+    width: 45px;
+    height: 22px;
+    background: #3cb371;
+    border-radius: 50%;
+    top: 120px;
+    left: -10px;
+    transform: rotate(-30deg);
+}
+
+.leaf.right {
+    left: 50px;
+    transform: rotate(30deg);
+}
+
+/* Wrap */
+.wrap {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 240px;
+    height: 200px;
+    background: linear-gradient(to bottom, #ffe5ec, #ffccd5);
+    clip-path: polygon(0 0, 100% 0, 75% 100%, 25% 100%);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Ribbon */
+.ribbon {
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 25px;
+    background: #b3003c;
+    border-radius: 12px;
+}
+
+/* Floating animation */
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.rose {
+    animation: float 4s ease-in-out infinite;
+}
+
+.message {
+    position: absolute;
+    bottom: 20px;
+    font-size: 1.2rem;
+    color: #800020;
+    letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine's Day 🌹</h1>
+
+<div class="bouquet">
+
+    <!-- Rose 1 -->
+    <div class="rose" style="top:20px; left:115px;">
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="center"></div>
+        <div class="stem"></div>
+        <div class="leaf"></div>
+        <div class="leaf right"></div>
+    </div>
+
+    <!-- Rose 2 -->
+    <div class="rose" style="top:60px; left:40px;">
+        <div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="center"></div>
+        <div class="stem"></div><div class="leaf"></div>
+        <div class="leaf right"></div>
+    </div>
+
+    <!-- Rose 3 -->
+    <div class="rose" style="top:60px; left:190px;">
+        <div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="center"></div>
+        <div class="stem"></div><div class="leaf"></div>
+        <div class="leaf right"></div>
+    </div>
+
+    <div class="wrap"></div>
+    <div class="ribbon"></div>
+
+</div>
+
+<div class="message">
+   Take care of yourself always❤️
+</div>
+
+</body>
+</html>
